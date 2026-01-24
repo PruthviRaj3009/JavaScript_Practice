@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exercise 4</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
+    </style>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      :root {
+        --primary-color: #7f8ee8;
+        --text-color: white;
+        --secondary-color: #353a58;
+      }
+      body {
+        background-color: var(--secondary-color);
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+      }
+      ul {
+        padding: 10px;
+
+        font-family: "Orbitron", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        background-color: var(--primary-color);
+      }
+
+      ul li {
+        list-style: none;
+        display: inline;
+        padding: 20px;
+      }
+      li {
+        color: var(--text-color);
+      }
+      div {
+        color: var(--text-color);
+      }
+      .box1 {
+        display: flex;
+        align-items: center;
+        background-color: hsl(41, 31%, 27%);
+        padding: 20px;
+        margin: 20px;
+        height: 70vh;
+        justify-content: center;
+        width: 90vb;
+        border: white solid 2px;
+      }
+      .box2 {
+        padding: 20px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+
+        margin: 20px;
+        height: 70vh;
+
+        width: 90vb;
+
+        background-color: hsl(41, 31%, 27%);
+
+        border: white solid 2px;
+      }
+      .boxes {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+      }
+      .wraper {
+        justify-content: center;
+        align-items: center;
+        display: flex;
+      }
+      .DownBox {
+        background-color: #3e6f3f;
+        height: 20vh;
+        width: 180vb;
+        border: white solid 3px;
+        justify-content: center;
+        align-items: center;
+        display: flex;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 30px;
+      }
+      .float-btn {
+        position: fixed;
+        bottom: 20px; /* distance from bottom */
+        right: 20px; /* distance from right */
+        height: 60px;
+        width: 60px;
+        background-color: #7f8ee8;
+        color: white;
+        border: none;
+        border-radius: 50%; /* makes it circular */
+        font-size: 30px;
+        cursor: pointer;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+        /* transition: 0.2s; */
+        z-index: 2000; /* stay above everything */
+      }
+
+      .float-btn:hover {
+        transform: scale(1.1);
+        background-color: #6576d6;
+      }
+    </style>
+  </head>
+  <body>
+    <button class="float-btn">+</button>
+    <header>
+      <nav>
+        <ul>
+          <li>Home</li>
+          <li>About</li>
+          <li>File</li>
+          <li>Contact</li>
+        </ul>
+      </nav>
+    </header>
+    <div class="boxes">
+      <div class="box1"><h1>box1</h1></div>
+      <div class="box2"><h1>box2</h1></div>
+    </div>
+    <div class="wraper">
+      <div class="DownBox"><h1>DownBox</h1></div>
+    </div>
+  </body>
+</html>

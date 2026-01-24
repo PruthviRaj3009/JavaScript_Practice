@@ -1,0 +1,123 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(to right, #ffecd2, #fcb69f);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.wrapper {
+  width: 360px;
+}
+
+.card {
+  width: 100%;
+  background: white;
+  padding: 50px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.hidden {
+  display: none;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  border: 1.5px solid #ddd;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+.primary {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to right, #ff9966, #ff5e62);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.primary.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+.otp-container {
+  margin-bottom: 35px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.otp-container input {
+  width: 60px;
+  height: 60px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.otp-container input.error {
+  border: 2px solid red !important;
+}
+
+.link {
+  background: none;
+  border: none;
+  margin-top: 10px;
+  font-size: 15px;
+  color: #ff5e62;
+  cursor: pointer;
+}
+.phone-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.phone-box select,
+.phone-box input {
+  height: 48px; /* SAME height */
+  border: 1.5px solid #ddd;
+  border-radius: 12px;
+  padding: 0 12px;
+  font-size: 14px;
+}
+
+.phone-box select {
+  width: 95px; /* Country code size */
+  cursor: pointer;
+}
+
+.phone-box input {
+  flex: 1; /* Phone input expands */
+}
+/* Increase height of OTP page */
+#step2 {
+  padding-top: 50px !important;
+  padding-bottom: 90px !important;
+}
+
+/* Space below OTP boxes */
+#step2 .otp-container {
+  margin-bottom: 45px !important;
+}

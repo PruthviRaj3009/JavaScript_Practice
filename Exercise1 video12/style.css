@@ -1,0 +1,18 @@
+.video {
+  color: blue;
+  font-weight: bold;
+  /* background-color: rgb(218, 24, 24); */
+}
+.audio {
+  color: green;
+  font-style: italic;
+}
+body {
+  text-align: center;
+}
+
+video,
+audio {
+  display: block;
+  margin: 0 auto; /* makes media center */
+}

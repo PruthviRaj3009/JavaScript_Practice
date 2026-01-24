@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+  <body>
+    <h3>Student Information Form</h3>
+
+    <form onsubmit="return validateForm()">
+      Name:
+      <input type="text" id="name" /><br /><br />
+
+      Address:
+      <textarea id="address"></textarea><br /><br />
+
+      City:
+      <input type="text" id="city" /><br /><br />
+
+      State:
+      <input type="text" id="state" /><br /><br />
+
+      Gender:
+      <input type="radio" name="gender" /> Male
+      <input type="radio" name="gender" /> Female <br /><br />
+
+      Mobile Number:
+      <input type="text" id="mobile" /><br /><br />
+
+      Email ID:
+      <input type="text" id="email" /><br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+
+    <script>
+      function validateForm() {
+        var name = document.getElementById("name").value;
+        var mobile = document.getElementById("mobile").value;
+        var email = document.getElementById("email").value;
+
+        var namePattern = /^[A-Za-z ]+$/;
+        var mobilePattern = /^[0-9]{10}$/;
+        var emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+
+        if (!name.match(namePattern)) {
+          alert("Enter correct Name (alphabets only)");
+          return false;
+        }
+
+        if (!mobile.match(mobilePattern)) {
+          alert("Enter valid 10-digit Mobile Number");
+          return false;
+        }
+
+        if (!email.match(emailPattern)) {
+          alert("Enter valid Email ID");
+          return false;
+        }
+
+        alert("Form submitted successfully");
+      }
+    </script>
+  </body>
+</html>
